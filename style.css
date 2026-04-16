@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+}
+h1 {
+    text-align: center;
+    margin: 50px;
+}
+
+.search-container label {
+ display: block;
+ text-align: center;
+ margin: 40px
+}
+
+.center {
+    margin: auto;
+}
+.center p {
+    text-align: center;
+    line-height: 1.6;
+    margin-top: 25px;
+    margin-bottom: 25px
+}
+
+.auto {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+
+}
+
+
+.auto input, button {
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.auto input {
+    background: rgba(255,255,255, 0.1);
+    color: white;
+    outline: none;
+    transition: all 0.3s ease;
+
+}
+.auto input:focus {
+    border-color: #f39c12;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(243, 156, 18, 0.5)
+}
+
+.auto button {
+    border: none;
+    background: linear-gradient(45deg, #f39c12, #e67e22);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: transform 0.1s, box-shadow 0.2;
+    margin-left: 10px;
+}
+
+.auto button:hover {
+ transform: scale(1.05);
+ box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4);
+}
+
+.auto button:active { 
+    transform: scale(0.98)
+}
+.table {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    margin: 80px;
+    width: 70%;
+    color: white;
+    
+}
+
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+.table th, td {
+    border-bottom: 1px, solid, rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding: 12px;
+
+    
+}
+tr:hover {
+    background: rgba(255, 255, 255, 0.5)
+}
+    
